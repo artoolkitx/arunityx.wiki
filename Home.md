@@ -1,1 +1,2 @@
-[Knows issues](Known-issues)
+- [Starting a new project](Starting-a-new-project)
+- [Known issues](Known-issues)
