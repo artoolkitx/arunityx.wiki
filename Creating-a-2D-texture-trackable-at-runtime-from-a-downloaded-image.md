@@ -37,9 +37,9 @@ Once the `ARTrackable` has been added, a typical use case is to link it to the p
 // Do other things with the trackable:
 AROrigin root = FindObjectOfType<AROrigin>();
 GameObject go = new GameObject("myTrackedObject");
+// Place the object in the scene. No need to set position, rotation, or and scale
+// as those will be set by ARTrackedObject.
 go.transform.parent = root.transform;
-// position and rotation are set by the trackable, but we should set scale.
-go.transform.localScale = Vector3.one;
 ARTrackedObject to = go.AddComponent<ARTrackedObject>();
 to.Tag = myImageTrackableTag;
 ```
