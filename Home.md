@@ -1,3 +1,26 @@
-- [Starting a new project](Starting-a-new-project)
-- [Creating a 2D texture trackable at runtime from a downloaded image](Creating-a-2D-texture-trackable-at-runtime-from-a-downloaded-image)
-- [Known issues](Known-issues)
+# Welcome to the arunityX wiki!
+
+arunityX brings the full functionality of [artoolkitX](https://github.com/artoolkitx/artoolkitx/wiki/Home/) into the [Unity](https://unity.com/) visual development environment. It consists of a set of Unity script components which integrate seamlessly with your Unity project, native plugins which implement the underlying core functionality, and a set of examples and accompanying resources that act as starting points.
+
+# Introduction
+
+- [[System Requirements]]
+- [[How arunityX Works]]
+- Quick Start
+- [[Starting a new project]]
+
+# Common tasks
+- [[Creating a 2D texture trackable at runtime from a downloaded image]]
+
+# Platform-specifics
+
+- [[arunityX on macOS]]
+- [[arunityX on iOS]]
+- [[arunityX on Android]]
+  - [[Advanced arunityX Android Application Customization]]
+- [[arunityX on Linux]]
+
+# Reference
+
+- arunityX API reference
+- [[Known issues]]
