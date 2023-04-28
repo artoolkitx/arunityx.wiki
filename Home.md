@@ -1,2 +1,3 @@
 - [Starting a new project](Starting-a-new-project)
+- [Creating a 2D texture trackable at runtime from a downloaded image](Creating-a-2D-texture-trackable-at-runtime-from-a-downloaded-image)
 - [Known issues](Known-issues)
