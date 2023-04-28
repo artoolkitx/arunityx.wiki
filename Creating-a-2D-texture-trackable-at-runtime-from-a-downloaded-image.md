@@ -29,7 +29,7 @@ IEnumerator DownloadAndAdd2D(string url, float width, string trackableTag, Actio
 }
 ```
 
-Once the `ARTrackable` has been added, a typical use case is to link it to the pose of an object in the scene. In the example below, it is assumed that the scene already contains an `AROrigin` component attached to the root of our scene, and an `ARCamera` somewhere in the scene. We then locate the root of our AR scene by finding the `AROrigin` component, create a new `GameObject` under it, and add an `ARTrackedObject` component to the `GameObject`, and link the pose the pose (the position and orientation) of this `GameObject` to our `ARTrackable` by setting the `Tag` field on the `ARTrackedObject` to the same value we set on the `ARTrackable` above:
+Once the `ARTrackable` has been added, a typical use case is to link it to the pose of an object in the scene. In the example below, it is assumed that the scene already contains an `AROrigin` component attached to the root of our scene, and an `ARCamera` somewhere in the scene. We then locate the root of our AR scene by finding the `AROrigin` component, create a new `GameObject` under it and add an `ARTrackedObject` component to it, and finally link its pose (the position and orientation) to our `ARTrackable` by setting the `Tag` field on the `ARTrackedObject` to the same value we set on the `ARTrackable` above:
 ```
 AROrigin root = FindObjectOfType<AROrigin>();
 GameObject go = new GameObject("myTrackedObject");
