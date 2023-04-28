@@ -3,16 +3,19 @@ The "2D" tracker allows runtime creation of 2D texured trackables without any pr
 In arunityX, creation of a 2D trackable at runtime is achieved by placing the desired image into the filesystem on the device, and then passing the path to the image and the real-world image width (in Unity units, usually metres) to a factory method `ARTrackable.Add2D`.
 
 ```
-string myImageURL = "https://github.com/artoolkitx/arunityx/raw/master/Documentation/Marker%20images/pinball.jpg";
-float myImageWidth = 0.188f; // 188 mm wide.
-string myImageTrackableTag = "pinball";
+void addMyTrackable()
+{
+    string myImageURL = "https://github.com/artoolkitx/arunityx/raw/master/Documentation/Marker%20images/pinball.jpg";
+    float myImageWidth = 0.188f; // 188 mm wide.
+    string myImageTrackableTag = "pinball";
 
-StartCoroutine(DownloadAndAdd2D(myImageURL, myImageWidth, (t) => {
-    t.Tag = myImageTrackableTag;
-    // Do other things with the trackable.
-});
+    StartCoroutine(DownloadAndAdd2D(myImageURL, myImageWidth, (t) => {
+        t.Tag = myImageTrackableTag;
+        // Do other things with the trackable:
+    });
+}
 
-IEnumerator DownloadAndAdd2D(string url, float width, string trackableTag, Action<ARTrackable> onSuccess)
+IEnumerator DownloadAndAdd2D(string url, float width, Action<ARTrackable> onSuccess)
 {
     string downloadPath = Path.Combine(Application.temporaryCachePath, Path.GetRandomFileName);
     using (www = UnityWebRequest.Get(url))
@@ -29,8 +32,9 @@ IEnumerator DownloadAndAdd2D(string url, float width, string trackableTag, Actio
 }
 ```
 
-Once the `ARTrackable` has been added, a typical use case is to link it to the pose of an object in the scene. In the example below, it is assumed that the scene already contains an `AROrigin` component attached to the root of our scene, and an `ARCamera` somewhere in the scene. We then locate the root of our AR scene by finding the `AROrigin` component, create a new `GameObject` under it and add an `ARTrackedObject` component to it, and finally link its pose (the position and orientation) to our `ARTrackable` by setting the `Tag` field on the `ARTrackedObject` to the same value we set on the `ARTrackable` above:
+Once the `ARTrackable` has been added, a typical use case is to link it to the pose of an object in the scene. In the example below, it is assumed that the scene already contains an `AROrigin` component attached to the root of our scene, and an `ARCamera` somewhere in the scene. We then locate the root of our AR scene by finding the `AROrigin` component, create a new `GameObject` under it and add an `ARTrackedObject` component to it, and finally link its pose (the position and orientation) to our `ARTrackable` by setting the `Tag` field on the `ARTrackedObject` to the same value we set on the `ARTrackable` above. This code fits below "Do other things with the trackable" above:
 ```
+// Do other things with the trackable:
 AROrigin root = FindObjectOfType<AROrigin>();
 GameObject go = new GameObject("myTrackedObject");
 go.transform.parent = root.transform;
