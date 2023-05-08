@@ -6,7 +6,7 @@ arunityX brings the full functionality of [artoolkitX](https://github.com/artool
 
 - [[System Requirements]]
 - [[How arunityX Works]]
-- Quick Start
+- [Quick Start](https://github.com/artoolkitx/arunityx/blob/master/Quick%20start.md)
 - [[Starting a new project]]
 
 # Common tasks
