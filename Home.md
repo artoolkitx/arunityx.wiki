@@ -11,6 +11,7 @@ arunityX brings the full functionality of [artoolkitX](https://github.com/artool
 
 # Common tasks
 - [[Creating a 2D texture trackable at runtime from a downloaded image]]
+- [[Laying out your AR scene and the role of AROrigin]]
 
 # Platform-specifics
 
