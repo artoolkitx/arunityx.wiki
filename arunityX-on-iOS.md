@@ -4,6 +4,8 @@ artoolkitX for Unity for iOS supports the same platforms as artoolkitX for iOS, 
 
 While you may be able to export an iOS project from Unity on Windows, as deployment from Unity on iOS involves a required additional step of building the exported Xcode project, generally a Mac running Xcode 14 or later is required. If building the package from source, a Mac is required to build and/or fetch the iOS native plugin.
 
+An Apple Developer Account is required to build for iOS devices. Running artoolkitX in the simulator is not supported.
+
 ## Video input.
 
 It uses the same AVFoundation-based video capture module as artoolkitX for mac OS. The SDK supports auto-configuration of the video feed, using the `ARVideoConfig` component:
@@ -35,4 +37,4 @@ artoolkitX for Unity includes a [post-processor Unity Editor script](https://git
 2. Disables bitcode generation (still enabled in Unity as of Unity 2021.3, but now deprecated in Xcode 14).
 3. Checks that the "camera usage description" field in the Unity "Project Settings" is set to a reasonable default.
 
-Other things to check 
+Be sure to set the name of your iOS development team in Unity, or you will be prompted for it when attempting to build the Xcode project.
