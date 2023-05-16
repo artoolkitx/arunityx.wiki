@@ -4,10 +4,9 @@ arunityX brings the full functionality of [artoolkitX](https://github.com/artool
 
 # Introduction
 
-- [[System Requirements]]
-- [[How arunityX Works]]
 - [Quick Start](https://github.com/artoolkitx/arunityx/blob/master/Quick%20start.md)
 - [[Starting a new project]]
+- [[How arunityX Works]]
 
 # Common tasks
 - [[Creating a 2D texture trackable at runtime from a downloaded image]]
