@@ -34,6 +34,7 @@ If you prefer to move the camera relative to a single trackable, instead add an 
 
 ## Additional setup.
 
+_The following paragraph applies only to versions 1.1.10 and older. Script execution order is automatically set as of artoolkitX for Unity v1.1.11._
 1. Set script execution order/
 One additional setting to ensure that `ARController`'s `Update()` method runs before `ARTrackable`'s, is to explicitly set the script execution order of `ARController` to a value below 0. E.g.:
 <img width="819" alt="sSetting the script execution order for ARController in the Unity project settings to -100" src="https://user-images.githubusercontent.com/5752887/234725945-83be2226-c650-416d-b764-ab2e5c102556.png">
