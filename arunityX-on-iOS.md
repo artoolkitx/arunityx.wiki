@@ -38,3 +38,10 @@ artoolkitX for Unity includes a [post-processor Unity Editor script](https://git
 3. Checks that the "camera usage description" field in the Unity "Project Settings" is set to a reasonable default.
 
 Be sure to set the name of your iOS development team in Unity, or you will be prompted for it when attempting to build the Xcode project.
+
+## Common problems and solutions
+
+| Problem | Cause | Solution or workaround | 
+| - | - | - |
+| When iOS is selected as target OS in Unity, Unity Editor shows error `EntryPointNotFoundException: arwRegisterLogCallback assembly:<unknown assembly> type:<unknown type> member:(null)` or similar. | Unity Editor appears to be caching older versions of the libARX.a native iOS plugin | Close the project, delete the Unity projects `Library` folder, and re-import. | 
+
