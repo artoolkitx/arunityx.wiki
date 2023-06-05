@@ -18,7 +18,7 @@ arunityX brings the full functionality of [artoolkitX](https://github.com/artool
 - [[arunityX on iOS]]
 - [[arunityX on Android]]
   - [[Advanced arunityX Android Application Customization]]
-- [[arunityX on Linux]]
+- [[arunityX on Windows]]
 
 # Reference
 
