@@ -20,6 +20,9 @@ arunityX brings the full functionality of [artoolkitX](https://github.com/artool
   - [[Advanced arunityX Android Application Customization]]
 - [[arunityX on Windows]]
 
+# Advanced usage
+= [[Using a local build of artoolkitX]]
+
 # Reference
 
 - arunityX API reference
