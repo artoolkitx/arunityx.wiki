@@ -21,7 +21,7 @@ arunityX brings the full functionality of [artoolkitX](https://github.com/artool
 - [[arunityX on Windows]]
 
 # Advanced usage
-= [[Using a local build of artoolkitX]]
+- [[Using a local build of artoolkitX]]
 
 # Reference
 
