@@ -2,11 +2,11 @@ At runtime, artoolkitX for Unity creates objects in the scene to render the came
 
 The video background requires its own layer. You specify this layer via the setting on ARController:
 
-<img width="359" alt="Unity Editor view of ARController component, showing the layer setting under video settings" src="https://github.com/artoolkitx/arunityx/assets/5752887/6b5bb7d2-d2fc-4e1c-87fa-bdf63bd9d19c">
+<img width="605" alt="Unity Editor view of ARController component, showing the layer setting under video settings" src="https://github.com/artoolkitx/arunityx/assets/5752887/056e5bc0-7e61-4e14-8830-c0e2c8e114b8">
 
 The video background will be created in this layer, and associated with a 2D orthogonal camera which renders only this layer. While any Camera with ARCamera component attached will have its culling mask set so as to not render the content of this layer, if you have other camera cameras in the scene you should unset this layer on their culling mask:
 
-<img width="869" alt="Unity Editor view of an extra Camera component showing its culling mask with video background layer unchecked" src="https://github.com/artoolkitx/arunityx/assets/5752887/f5c2366f-263d-4a57-b1e2-6e870ffb2908">
+<img width="1139" alt="Unity Editor view of an extra Camera component showing its culling mask with video background layer unchecked" src="https://github.com/artoolkitx/arunityx/assets/5752887/5c38581b-1eaf-4e7b-bb73-ec59b427906c">
 
 Since the video background image is not usually wanted in the Unity Editor scene view, it is recommended to hide the layer from the scene view using the Layers inspector. Click the "eye" icon so it is crossed out.
 
