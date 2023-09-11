@@ -2,7 +2,8 @@
 
 1. If starting with a new Unity project, the "3D" template is most appropriate.
 <img width="1136" alt="image" src="https://user-images.githubusercontent.com/5752887/228721762-b13e25db-2d34-4afc-98c1-b706a253cca1.png">
-2. The artoolkitX for Unity package is published on the OpenUPM package management system. Go to https://openupm.com/packages/org.artoolkitx.artoolkitx-unity/ and follow the instructions on that page on how to add the package to your Unity project using Unity's package manager.
+
+2. The artoolkitX for Unity package is published on the OpenUPM package management system. Go to [https://openupm.com/packages/org.artoolkitx.artoolkitx-unity/](https://openupm.com/packages/org.artoolkitx.artoolkitx-unity/) and follow the instructions on that page on how to add the package to your Unity project using Unity's package manager.
 3. (Alternative to step 2). If you wish to modify artoolkitX for Unity, check out the `master` branch of the artoolkitX for Unity repository, and open the root of the checked-out repository as a Unity Project.
 
 ## Add essential artoolkitX objects in the scene
