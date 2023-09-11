@@ -1,4 +1,4 @@
-The artoolkitX for Unity package includes pre-compiled native plugins of artoolkitX for each platform:
+Versions of the artoolkitX for Unity package published on OpenUPM or via the `upm` branch of the arunityx GitHub repository include pre-compiled native plugins of artoolkitX for each platform:
 ```
 Plugins/Android/libs/arm64-v8a/libARX.so
 Plugins/Android/libs/armeabi-v7a/libARX.so
@@ -18,10 +18,10 @@ where `PLATFORMS` is one or more of: `android`, `ios`, `macos`, or `windows`. Th
 
 Note that it is not possible to unpack the macos or ios packages on a Windows system.
 
-To use a local build, use the same build script, but check out artoolkitx as a git submodule into the `Sources/Extras/artoolkitx` directory first:
+To use a local build, use the same build script, but check out artoolkitx as a git submodule into the `dev/artoolkitx` directory first:
 
 ```
-cd Source/
+cd dev/
 git submodule init
 git submodule update
 ./build.sh --dev PLATFORMS
@@ -36,4 +36,4 @@ If you wish to use a debug build and/or do debug logging, you'll need to use a l
 
 Debug logging is only available in a debug build, and with the log level set to AR_LOG_LEVEL_DEBUG:
 
-<img width="363" alt="Unity Editor view of ARController component, showing the Log level set to AR_LOG_LEVEL_DEBUG" src="https://github.com/artoolkitx/arunityx/assets/5752887/f9de3f2a-6ff9-4982-ac7e-7c49add53a5e">
+<img width="363" alt="Unity Editor view of ARXController component, showing the Log level set to AR_LOG_LEVEL_DEBUG" src="https://github.com/artoolkitx/arunityx/assets/5752887/f9de3f2a-6ff9-4982-ac7e-7c49add53a5e">
