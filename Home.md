@@ -22,6 +22,7 @@ arunityX brings the full functionality of [artoolkitX](https://github.com/artool
 - [[arunityX on Windows]]
 
 # Advanced usage
+- [[Modifying artoolkitX for Unity]]
 - [[Using a local build of the artoolkitX native plugins]]
 
 # Reference
