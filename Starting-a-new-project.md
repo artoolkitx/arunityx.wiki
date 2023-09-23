@@ -10,7 +10,7 @@
 
 1. There are a handful of essential components you should add into your scene. The key component that results in loading of the ARX plugin is `ARXController`. Generally, this is most conveniently added to an empty GameObject in your scene. Once added, Unity will also add an `ARXVideoConfig` object.
 2. Locate the root object of your scene which is the "origin" for the part of your scene which you wish to manipulate via artoolkitX. Add an instance of the `ARXOrigin` component to this object. 
-3. Add an instance of `ARXCamera` to the object containing the Unity `Camera` object.
+3. Add an instance of `ARXCamera` to the object containing the Unity `Camera` object, and make sure that this is a child object of the scene root (i.e. a child object of the ARXOrigin).
 
 ## Add trackables and components to objects you want to move.
 artoolkitX supports two common modes of building an AR scene:
