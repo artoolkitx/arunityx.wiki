@@ -20,7 +20,7 @@ artoolkitX supports two common modes of building an AR scene:
 
 In either case, you will need to define what real-world objects should be tracked; so-called "trackables". artoolkitX offers a choice between 2D planar images, or square markers with a border. For square markers, the interior of the marker can be defined by a 2D barcode (of varying types) or simple images (with some restrictions).
 
-To define the trackable at design time, simply add one or more `ARXTrackable` components. Usually, these are best kept grouped on the same GameObject as the ARXController. If you want to defined trackables at runtime in code, take a look at the source for `ARXTrackable.cs` for the factory methods including `ARXTrackable.Add2D()`, `ARXTrackable.AddSquareBarcode()` and `ARXTrackable.AddSquarePattern()`.
+To define the trackable at design time, simply add one or more `ARXTrackable` components. Usually, these are best kept grouped on the same GameObject as the ARXController. If you want to define trackables at runtime in code, take a look at the source for `ARXTrackable.cs` for the factory methods including `ARXTrackable.Add2D()`, `ARXTrackable.AddSquareBarcode()` and `ARXTrackable.AddSquarePattern()`.
 
 When adding each `ARXTrackable`, be sure to set it's "tag" value. This is a string which is used to link the `ARXTrackable` to the `ARXTrackedObject` in the scene.
 
