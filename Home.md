@@ -20,6 +20,7 @@ arunityX brings the full functionality of [artoolkitX](https://github.com/artool
 - [[arunityX on Android]]
   - [[Advanced arunityX Android Application Customization]]
 - [[arunityX on Windows]]
+- [[arunityX on Unity Web builds]]
 
 # Advanced usage
 - [[Modifying artoolkitX for Unity]]
